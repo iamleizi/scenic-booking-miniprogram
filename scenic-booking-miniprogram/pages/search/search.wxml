@@ -1,0 +1,5 @@
+<view class="search-page pixel-bg">
+  <view class="search-bar"><input value="{{keyword}}" bindinput="onInput" placeholder="搜索景点/城市/预约入口" focus /><text bindtap="cancel">取消</text></view>
+  <view class="chips"><text wx:for="{{hots}}" wx:key="*this" bindtap="quick" data-key="{{item}}">{{item}}</text></view>
+  <view class="result panel" wx:for="{{results}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}"><image src="{{item.cover}}" mode="aspectFill"/><view><b>{{item.name}}</b><text>{{item.district}} · {{item.distance}}</text><text class="badge badge-green">可预约</text></view><button catchtap="book" data-id="{{item.id}}">预约</button></view>
+</view>

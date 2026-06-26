@@ -1,0 +1,3 @@
+const { spots } = require('../../data/spots')
+const { openBooking } = require('../../utils/booking')
+Page({ data:{ keyword:'', hots:['故宫','天坛公园','长城','博物馆','免费预约'], results:spots.slice(0,5) }, onInput(e){ const k=e.detail.value; this.setData({ keyword:k, results: spots.filter(s=>!k || s.name.includes(k) || s.category.includes(k) || s.district.includes(k)) }) }, quick(e){ const k=e.currentTarget.dataset.key; this.setData({ keyword:k, results:spots.filter(s=>s.name.includes(k) || s.category.includes(k) || k==='博物馆' && s.category==='museum') }) }, goDetail(e){ wx.navigateTo({ url:`/pages/detail/detail?id=${e.currentTarget.dataset.id}` }) }, book(e){ openBooking(spots.find(s=>s.id===e.currentTarget.dataset.id)) }, cancel(){ wx.navigateBack() } })

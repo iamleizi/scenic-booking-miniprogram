@@ -1,0 +1,45 @@
+page {
+  background: #FDF6E8;
+  color: #3C2A1A;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.pixel-bg {
+  background: linear-gradient(180deg, #FFF7DF 0%, #F6E1B8 100%);
+}
+.panel {
+  background: #FFF4DC;
+  border: 4rpx solid #9B6A2F;
+  border-radius: 20rpx;
+  box-shadow: 0 8rpx 0 #D3A765, inset 0 0 0 2rpx rgba(255,255,255,.5);
+}
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 34rpx;
+  font-weight: 800;
+  margin: 28rpx 24rpx 16rpx;
+}
+.section-more { color:#8B6A3E; font-size:24rpx; font-weight:500; }
+.badge {
+  display: inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+  border: 2rpx solid #9B6A2F;
+  background:#F9E6B9;
+  color:#684319;
+  font-size: 20rpx;
+}
+.badge-green { background:#DDF1C8; color:#35763B; border-color:#78A96A; }
+.btn-primary {
+  background: linear-gradient(180deg, #49A64C, #237B32);
+  color: #FFF7D2;
+  border: 4rpx solid #165C25;
+  box-shadow: 0 6rpx 0 #0E441B;
+  border-radius: 14rpx;
+  font-weight: 800;
+  text-align:center;
+}
+.card-image { width:100%; height:100%; display:block; background:#E5C889; }

@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/city/city",
+    "pages/discover/discover",
+    "pages/profile/profile",
+    "pages/detail/detail",
+    "pages/search/search",
+    "pages/city-switch/city-switch"
+  ],
+  "window": {
+    "navigationBarTitleText": "全国景区预约",
+    "navigationBarBackgroundColor": "#F7E7C6",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FDF6E8"
+  },
+  "tabBar": {
+    "color": "#6B5635",
+    "selectedColor": "#C65A32",
+    "backgroundColor": "#FFF2D8",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/home/home", "text": "首页" },
+      { "pagePath": "pages/city/city", "text": "城市" },
+      { "pagePath": "pages/discover/discover", "text": "发现" },
+      { "pagePath": "pages/profile/profile", "text": "我的" }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于展示附近可预约景点与距离排序"
+    }
+  },
+  "requiredPrivateInfos": ["getLocation"],
+  "lazyCodeLoading": "requiredComponents"
+}

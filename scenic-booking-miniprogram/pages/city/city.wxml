@@ -1,0 +1,21 @@
+<view class="city pixel-bg">
+  <view class="topbar">
+    <view class="city-select" bindtap="goCitySwitch">切换城市　{{city}}⌄</view>
+    <view class="search" bindtap="goSearch">🔍 搜索景点</view>
+  </view>
+  <scroll-view scroll-x class="filter-row">
+    <text wx:for="{{districts}}" wx:key="*this" class="filter {{activeDistrict===item?'active':''}}" bindtap="selectDistrict" data-name="{{item}}">{{item}}</text>
+  </scroll-view>
+  <view class="sort-row">
+    <text class="sort active">综合排序</text><text class="sort">距离优先</text><text class="sort">热度优先</text><text class="sort">筛选›</text>
+  </view>
+  <view class="grid">
+    <view class="spot panel" wx:for="{{list}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <image src="{{item.cover}}" mode="aspectFill" class="spot-img" />
+      <view class="name">{{item.name}}</view>
+      <view class="meta"><text class="badge">官方</text><text class="badge badge-green">可预约</text><text>{{item.distance}}</text></view>
+      <text class="heart">♡</text>
+    </view>
+  </view>
+  <view class="load-more">加载更多⌄</view>
+</view>

@@ -1,0 +1,17 @@
+<view class="detail pixel-bg" wx:if="{{spot}}">
+  <view class="hero-wrap">
+    <image class="hero" src="{{spot.cover}}" mode="aspectFill" />
+    <view class="back" bindtap="back">‹</view><view class="fav">♥</view>
+  </view>
+  <view class="info panel">
+    <view class="title-row"><text class="title">{{spot.name}}</text><text class="badge">官方</text><text class="badge badge-green">可预约</text></view>
+    <view class="addr">📍 北京市{{spot.district}} · {{spot.distance}}</view>
+    <view class="stats"><view><b>06:30-21:00</b><text>开放时间</text></view><view><b>2-4小时</b><text>建议游玩</text></view><view><b>{{spot.distance}}</b><text>距离您</text></view></view>
+    <view class="section">景点介绍</view>
+    <view class="desc">这里是{{spot.name}}，支持官方预约入口聚合。实际项目中可由后台 CMS 维护开放时间、预约规则、退改提示和攻略内容。</view>
+    <button class="btn-primary cta" bindtap="book">跳转官方小程序预约</button>
+    <view class="entry-title">其他官方入口</view>
+    <view class="entry-grid"><view class="entry-card">官方小程序<text>微信内直达跳转</text></view><view class="entry-card">微信公众号<text>关注公众号预约</text></view><view class="entry-card">H5 官网<text>浏览器打开</text></view></view>
+    <view class="tips">温馨提示：请提前确认预约日期与入园证件要求，预约成功后按官方规则入园。</view>
+  </view>
+</view>

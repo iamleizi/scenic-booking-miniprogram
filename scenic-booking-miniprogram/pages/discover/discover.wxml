@@ -1,0 +1,9 @@
+<view class="discover pixel-bg">
+  <view class="top-title">发现</view>
+  <view class="section-title"><text>周末轻旅行</text><text class="section-more">更多›</text></view>
+  <scroll-view scroll-x class="topic-scroll"><view class="topic panel" wx:for="{{topics}}" wx:key="title"><image src="{{item.image}}" mode="aspectFill"/><text>{{item.title}}</text></view></scroll-view>
+  <view class="section-title"><text>博物馆必打卡</text><text class="section-more">更多›</text></view>
+  <view class="discover-grid"><view class="item panel" wx:for="{{museums}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}"><image src="{{item.cover}}" mode="aspectFill"/><view>{{item.name}}</view><text>官方 · 可预约</text></view></view>
+  <view class="section-title"><text>免费可预约</text><text class="section-more">更多›</text></view>
+  <view class="free-card panel" wx:for="{{freeList}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}"><image src="{{item.cover}}" mode="aspectFill"/><view><b>{{item.name}}</b><text>官方入口直达，适合半日游</text></view></view>
+</view>

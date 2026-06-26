@@ -1,0 +1,11 @@
+<view class="profile pixel-bg">
+  <view class="user panel"><view class="avatar">👨‍🌾</view><view><b>谷友小王</b><text>微信号：valley2024</text></view><text class="gear">⚙</text></view>
+  <view class="section-title"><text>我的收藏</text></view>
+  <view class="icons panel"><view>🏛<text>景点收藏</text></view><view>🎟<text>活动收藏</text></view><view>🌲<text>路线收藏</text></view><view>🧳<text>全部收藏</text></view></view>
+  <view class="section-title"><text>浏览历史</text></view>
+  <scroll-view scroll-x class="history"><view wx:for="{{history}}" wx:key="id" class="history-card panel" bindtap="goDetail" data-id="{{item.id}}"><image src="{{item.cover}}" mode="aspectFill"/><text>{{item.name}}</text></view></scroll-view>
+  <view class="section-title"><text>我的预约</text></view>
+  <view class="icons panel"><view>📋<text>待预约</text></view><view>✅<text>已预约</text></view><view>☑️<text>已完成</text></view><view>✖️<text>已取消</text></view></view>
+  <view class="section-title"><text>常用工具</text></view>
+  <view class="tools panel"><view>🔗 官方入口</view><view>🎧 客服帮助</view><view>📝 意见反馈</view><view>📤 分享给好友</view></view>
+</view>

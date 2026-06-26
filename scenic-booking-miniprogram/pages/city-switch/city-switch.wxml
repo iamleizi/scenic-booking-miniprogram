@@ -1,0 +1,8 @@
+<view class="switch pixel-bg">
+  <view class="title">切换城市</view>
+  <view class="current panel">当前城市 <b>{{current}}</b></view>
+  <view class="section-title"><text>热门城市</text></view>
+  <view class="hot-cities"><text wx:for="{{cities}}" wx:key="*this" bindtap="pick" data-city="{{item}}">{{item}}</text></view>
+  <view class="section-title"><text>按拼音选择</text></view>
+  <view class="list panel"><view wx:for="{{cities}}" wx:key="*this" bindtap="pick" data-city="{{item}}">{{item}}<text>›</text></view></view>
+</view>

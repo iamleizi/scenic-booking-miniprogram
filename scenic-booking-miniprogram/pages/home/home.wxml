@@ -1,0 +1,54 @@
+<view class="home pixel-bg">
+  <view class="topbar">
+    <view class="city-pill" bindtap="goCitySwitch">📍 {{city}}</view>
+    <view class="search" bindtap="goSearch">🔍 搜索景点/场馆/活动</view>
+  </view>
+
+  <swiper class="hero" indicator-dots circular autoplay>
+    <swiper-item wx:for="{{banners}}" wx:key="title">
+      <image class="hero-img" src="{{item.image}}" mode="aspectFill" />
+      <view class="hero-mask"></view>
+      <view class="hero-text">
+        <view class="hero-tag">{{city}}</view>
+        <view class="hero-title">{{item.title}}</view>
+        <view class="hero-sub">官方入口 · 一站直达 · 轻松出行</view>
+      </view>
+    </swiper-item>
+  </swiper>
+
+  <view class="section-title"><text>热门预约</text><text class="section-more" bindtap="goCity">全部 10个 ›</text></view>
+  <scroll-view class="hot-scroll" scroll-x enable-flex>
+    <view class="hot-card panel" wx:for="{{hotSpots}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <image class="hot-img" src="{{item.cover}}" mode="aspectFill" />
+      <view class="hot-name">{{item.name}}</view>
+      <view class="row"><text class="badge">官方</text><text class="badge badge-green">可预约</text></view>
+      <view class="reserve-mini" catchtap="bookNow" data-id="{{item.id}}">去预约</view>
+    </view>
+  </scroll-view>
+
+  <view class="near panel">
+    <view class="near-left">
+      <view class="near-title">附近可预约</view>
+      <view class="near-sub">📍 距离您 3km 内</view>
+      <view class="near-line" wx:for="{{nearSpots}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+        <text class="near-icon">{{item.icon}}</text><text class="near-name">{{item.name}}</text><text class="near-distance">{{item.distance}} ›</text>
+      </view>
+    </view>
+    <view class="map-card" bindtap="goCity">
+      <view class="road r1"></view><view class="road r2"></view><view class="road r3"></view>
+      <view class="pin red"></view><view class="pin green"></view><view class="pin orange"></view>
+    </view>
+  </view>
+
+  <view class="section-title"><text>按区域景点</text><text class="section-more" bindtap="goCity">更多地区 ›</text></view>
+  <scroll-view scroll-x class="district-tabs">
+    <text wx:for="{{districts}}" wx:key="*this" class="district-chip">{{item}}</text>
+  </scroll-view>
+  <view class="area-grid">
+    <view class="area-card panel" wx:for="{{areaSpots}}" wx:key="id" bindtap="goDetail" data-id="{{item.id}}">
+      <image class="area-img" src="{{item.cover}}" mode="aspectFill" />
+      <view class="area-name">{{item.name}}</view>
+      <view class="area-meta"><text>官方</text><text>可预约</text><text>{{item.distance}}</text></view>
+    </view>
+  </view>
+</view>
